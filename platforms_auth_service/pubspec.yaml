@@ -1,6 +1,6 @@
 name: platforms_auth_service
 description: A new Flutter package project.
-version: 0.1.0
+version: 0.1.1
 publish_to: none
 
 environment:
@@ -21,7 +21,7 @@ dependencies:
   native_oauth_ids:
     git: 
       url: https://github.com/asoftwarefactory/native_oauth_ids.git
-      ref: v-0.1.0
+      ref: v-0.1.5
 
   
 dev_dependencies:

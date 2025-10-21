@@ -15,7 +15,7 @@ class AuthConfigurations {
   final List<String> promptValues;
   final String? state;
 
-  AuthConfigurations({
+  const AuthConfigurations({
     this.clientId = "",
     this.redirectUrl = "",
     this.issuer = "",
